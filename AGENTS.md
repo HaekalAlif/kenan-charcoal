@@ -46,3 +46,19 @@
 ## 6. Execution Workflow & Git Protocol
 - **Workflow:** Read context (`AGENTS.md` + `design.md`) → Plan → Implement minimally → Verify (`npm run lint` && `npm run build`).
 - **Git Protocol:** Never commit directly to `main`. Use feature branches (`feat/`, `fix/`, `style/`, `refactor/`, `docs/`, `chore/`). Use atomic commits with **Conventional Commits** (`<type>(<scope>): <summary>`).
+
+---
+
+## 7. Skill & Pre-Coding Discipline
+- **Local Skills Path:** `.opencode/skills/`
+- **Anti-AI-Slop Gate:** Before creating or changing UI/JSX/CSS:
+  1. ALWAYS read `design.md` and `AGENTS.md`.
+  2. Apply guidelines from `frontend-design` and `ui-ux-pro-max` (located in `.opencode/skills/`).
+  3. NEVER use generic SaaS AI slop (purple gradients, bubbly UI, fluff text).
+  4. Use `tabular-nums` for all technical data.
+- **Think Before Coding Gate:** For new features or changes to > 2 files:
+  1. **Brainstorming:** Map ambiguities and edge cases (use `.opencode/skills/brainstorming/SKILL.md`).
+  2. **Writing Plans:** Create a short plan in the chat (use `.opencode/skills/writing-plans/SKILL.md`).
+  3. **User Approval:** STOP and wait for user confirmation before implementation.
+  4. **Execution:** Follow the plan (use `.opencode/skills/executing-plans/SKILL.md`).
+  5. **Verification:** Run `npm run build` and `npm run lint` (use `.opencode/skills/verification-before-completion/SKILL.md`) before claiming success.
