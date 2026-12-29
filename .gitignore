@@ -13,6 +13,8 @@ yarn-debug.log*
 Thumbs.db
 
 # OpenCode & IDE
-.opencode/
 .vscode/
 .idea/
+
+# Keep skills in repository
+!.opencode/skills/
