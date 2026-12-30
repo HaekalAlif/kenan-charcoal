@@ -1,11 +1,70 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  /* Forest + white editorial palette (see design.md) */
+  --color-forest-deep: #06150E;
+  --color-forest: #0B2217;
+  --color-forest-canopy: rgba(18, 51, 36, 0.72);
+  --color-studio-white: #F8F8F5;
+  --color-studio-light: #F6F7F4;
+  --color-offwhite: #F1EFE9;
+  --color-sage: #C4D0C7;
+  --color-forest-ink: #0D2017;
+  --color-frame: rgba(208, 192, 148, 0.45);
+  --color-frame-strong: #C9B277;
+  --color-ember: #E85525;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Barlow Condensed', 'Arial Narrow', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', monospace;
+}
+
+:root {
+  --bg-forest-deep: #06150E;
+  --bg-forest: #0B2217;
+  --bg-forest-canopy: rgba(18, 51, 36, 0.72);
+  --bg-studio-white: #F8F8F5;
+  --bg-studio-light: #F6F7F4;
+  --text-white: #FFFFFF;
+  --text-offwhite: #F1EFE9;
+  --text-soft-sage: #C4D0C7;
+  --text-forest-ink: #0D2017;
+  --accent-frame: rgba(208, 192, 148, 0.45);
+  --accent-frame-strong: #C9B277;
+  --accent-ember: #E85525;
+}
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-forest-deep);
+  }
+
   body {
-    background-color: #0D1F17;
-    color: #F2EFE9;
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-forest-deep);
+    color: var(--text-offwhite);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--accent-frame-strong);
+    color: var(--bg-forest-deep);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-frame-strong);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .hairline {
+    border-color: var(--accent-frame);
+  }
+
+  .grain-texture {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+    background-repeat: repeat;
   }
 }
